@@ -219,29 +219,6 @@
       "quantity": 1,
       "log": [],
       "comment": ""
-    },
-    {
-      "id": "id_1795371128629_ta7pz",
-      "name": "Груда песка",
-      "desc": "",
-      "comment": "",
-      "stats": {
-        "hp": 0,
-        "str": 0,
-        "agi": 0,
-        "int": 0
-      },
-      "quantity": 1,
-      "log": [],
-      "revealed": true,
-      "category": "other",
-      "extraSlots": 0,
-      "extraSlotsName": "",
-      "description": "Когда-то были нардами",
-      "hiddenDescription": "",
-      "condition": "",
-      "slot": "",
-      "obtained": ""
     }
   ],
   "extraSections": [
@@ -39447,6 +39424,42 @@
             "quantity": 5,
             "log": [],
             "extraSections": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "id_1795971125316_ik3vr",
+      "time": "29.11.2026, 19:52",
+      "text": "Сез.1.5 Сесс.33 | Чушка | Инвентарь | Убрано «Груда песка»",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "remove",
+          "path": "inventory",
+          "id": "id_1795371128629_ta7pz",
+          "oldValue": {
+            "id": "id_1795371128629_ta7pz",
+            "name": "Груда песка",
+            "desc": "",
+            "comment": "",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "quantity": 1,
+            "log": [],
+            "revealed": true,
+            "category": "other",
+            "extraSlots": 0,
+            "extraSlotsName": "",
+            "description": "Когда-то были нардами",
+            "hiddenDescription": "",
+            "condition": "",
+            "slot": "",
+            "obtained": ""
           }
         }
       ]
