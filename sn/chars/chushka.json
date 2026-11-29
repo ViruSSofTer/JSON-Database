@@ -193,7 +193,7 @@
       "condition": "",
       "revealed": true,
       "obtained": "",
-      "quantity": 6,
+      "quantity": 5,
       "log": [],
       "extraSections": []
     },
@@ -38514,7 +38514,7 @@
             "condition": "",
             "revealed": true,
             "obtained": "",
-            "quantity": 6,
+            "quantity": 5,
             "log": [],
             "extraSections": []
           }
@@ -39390,6 +39390,63 @@
             "condition": "",
             "slot": "",
             "obtained": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "id_1795970921722_deh1k",
+      "time": "29.11.2026, 19:48",
+      "text": "Сез.1.5 Сесс.33 | Чушка | Инвентарь | Количество «\"Расслабляющие\" таблетки»: 6 → 5",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "update",
+          "path": "inventory",
+          "id": "id_1790914421215_ye896",
+          "oldValue": {
+            "id": "id_1790914421215_ye896",
+            "itemId": "id_1790914387866_gj5yt",
+            "name": "\"Расслабляющие\" таблетки",
+            "category": "consumable",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "extraSlots": 0,
+            "extraSlotsName": "",
+            "description": "Со слов Хармака, должны успокаивать.",
+            "hiddenDescription": "Неизвестный предмет",
+            "condition": "",
+            "revealed": true,
+            "obtained": "",
+            "quantity": 6,
+            "log": [],
+            "extraSections": []
+          },
+          "value": {
+            "id": "id_1790914421215_ye896",
+            "itemId": "id_1790914387866_gj5yt",
+            "name": "\"Расслабляющие\" таблетки",
+            "category": "consumable",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "extraSlots": 0,
+            "extraSlotsName": "",
+            "description": "Со слов Хармака, должны успокаивать.",
+            "hiddenDescription": "Неизвестный предмет",
+            "condition": "",
+            "revealed": true,
+            "obtained": "",
+            "quantity": 5,
+            "log": [],
+            "extraSections": []
           }
         }
       ]
