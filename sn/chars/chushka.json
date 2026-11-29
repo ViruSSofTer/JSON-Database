@@ -332,6 +332,22 @@
           "slot": "",
           "obtained": "",
           "revealed": true
+        },
+        {
+          "id": "id_1795413822415_nmo08",
+          "name": "Каменная ракетка для бадминтона",
+          "desc": "",
+          "comment": "",
+          "stats": {
+            "hp": 0,
+            "str": 0,
+            "agi": 0,
+            "int": 0
+          },
+          "quantity": 1,
+          "log": [],
+          "revealed": true,
+          "extraSections": []
         }
       ]
     },
@@ -39104,6 +39120,22 @@
                 "slot": "",
                 "obtained": "",
                 "revealed": true
+              },
+              {
+                "id": "id_1795413822415_nmo08",
+                "name": "Каменная ракетка для бадминтона",
+                "desc": "",
+                "comment": "",
+                "stats": {
+                  "hp": 0,
+                  "str": 0,
+                  "agi": 0,
+                  "int": 0
+                },
+                "quantity": 1,
+                "log": [],
+                "revealed": true,
+                "extraSections": []
               }
             ]
           }
@@ -39116,6 +39148,189 @@
             "sourceItemId": "id_1792927835366_ssbtj",
             "capacity": 1,
             "items": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "id_1795970522682_px125",
+      "time": "29.11.2026, 19:42",
+      "text": "Сез.1.5 Сесс.33 | Чушка | Общак | Перемещено «Каменная ракетка для бадминтона»: Инвентарь → Доп. слоты: id_1790881175707_g3lqw",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "remove",
+          "path": "inventory",
+          "id": "id_1795413822415_nmo08",
+          "oldValue": {
+            "id": "id_1795413822415_nmo08",
+            "name": "Каменная ракетка для бадминтона",
+            "desc": "",
+            "comment": "",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "quantity": 1,
+            "log": [],
+            "revealed": true,
+            "extraSections": []
+          }
+        },
+        {
+          "op": "updateSection",
+          "id": "id_1790881175707_g3lqw",
+          "oldValue": {
+            "id": "id_1790881175707_g3lqw",
+            "name": "Арканное кольцо",
+            "sourceItemId": "id_1790864452298_4fe6v",
+            "capacity": 10,
+            "items": [
+              {
+                "id": "id_1790919999980_fpt3z",
+                "itemId": "id_1790919905730_bdc1r",
+                "name": "Магический ковёр",
+                "category": "other",
+                "stats": {
+                  "hp": 0,
+                  "str": 0,
+                  "agi": 0,
+                  "int": 0
+                },
+                "extraSlots": 0,
+                "extraSlotsName": "",
+                "description": "",
+                "hiddenDescription": "Неизвестный предмет",
+                "condition": "Сильно повреждённый",
+                "revealed": true,
+                "obtained": "\"Добыт\" Решалами в Фортунаре для штурма Министерства.",
+                "quantity": 1,
+                "log": []
+              },
+              {
+                "id": "id_1795413739448_q76lt",
+                "name": "Каменная ракетка для бадминтона",
+                "desc": "",
+                "comment": "",
+                "stats": {
+                  "hp": 0,
+                  "str": 0,
+                  "agi": 0,
+                  "int": 0
+                },
+                "quantity": 1,
+                "log": [],
+                "revealed": true
+              },
+              {
+                "id": "id_1795413771686_ux7zs",
+                "name": "Каменный воланчик для бадминтона",
+                "desc": "",
+                "comment": "",
+                "stats": {
+                  "hp": 0,
+                  "str": 0,
+                  "agi": 0,
+                  "int": 0
+                },
+                "quantity": 1,
+                "log": [],
+                "category": "other",
+                "extraSlots": 0,
+                "extraSlotsName": "",
+                "description": "Чётко подходит в небольшую полость во лбу Чушки",
+                "hiddenDescription": "",
+                "condition": "",
+                "slot": "",
+                "obtained": "",
+                "revealed": true
+              }
+            ]
+          },
+          "value": {
+            "id": "id_1790881175707_g3lqw",
+            "name": "Арканное кольцо",
+            "sourceItemId": "id_1790864452298_4fe6v",
+            "capacity": 10,
+            "items": [
+              {
+                "id": "id_1790919999980_fpt3z",
+                "itemId": "id_1790919905730_bdc1r",
+                "name": "Магический ковёр",
+                "category": "other",
+                "stats": {
+                  "hp": 0,
+                  "str": 0,
+                  "agi": 0,
+                  "int": 0
+                },
+                "extraSlots": 0,
+                "extraSlotsName": "",
+                "description": "",
+                "hiddenDescription": "Неизвестный предмет",
+                "condition": "Сильно повреждённый",
+                "revealed": true,
+                "obtained": "\"Добыт\" Решалами в Фортунаре для штурма Министерства.",
+                "quantity": 1,
+                "log": []
+              },
+              {
+                "id": "id_1795413739448_q76lt",
+                "name": "Каменная ракетка для бадминтона",
+                "desc": "",
+                "comment": "",
+                "stats": {
+                  "hp": 0,
+                  "str": 0,
+                  "agi": 0,
+                  "int": 0
+                },
+                "quantity": 1,
+                "log": [],
+                "revealed": true
+              },
+              {
+                "id": "id_1795413771686_ux7zs",
+                "name": "Каменный воланчик для бадминтона",
+                "desc": "",
+                "comment": "",
+                "stats": {
+                  "hp": 0,
+                  "str": 0,
+                  "agi": 0,
+                  "int": 0
+                },
+                "quantity": 1,
+                "log": [],
+                "category": "other",
+                "extraSlots": 0,
+                "extraSlotsName": "",
+                "description": "Чётко подходит в небольшую полость во лбу Чушки",
+                "hiddenDescription": "",
+                "condition": "",
+                "slot": "",
+                "obtained": "",
+                "revealed": true
+              },
+              {
+                "id": "id_1795413822415_nmo08",
+                "name": "Каменная ракетка для бадминтона",
+                "desc": "",
+                "comment": "",
+                "stats": {
+                  "hp": 0,
+                  "str": 0,
+                  "agi": 0,
+                  "int": 0
+                },
+                "quantity": 1,
+                "log": [],
+                "revealed": true,
+                "extraSections": []
+              }
+            ]
           }
         }
       ]
