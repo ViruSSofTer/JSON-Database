@@ -222,7 +222,7 @@
     },
     {
       "id": "id_1795371128629_ta7pz",
-      "name": "Комплект каменных нардов (заменённые)",
+      "name": "Груда песка",
       "desc": "",
       "comment": "",
       "stats": {
@@ -237,7 +237,7 @@
       "category": "other",
       "extraSlots": 0,
       "extraSlotsName": "",
-      "description": "",
+      "description": "Когда-то были нардами",
       "hiddenDescription": "",
       "condition": "",
       "slot": "",
@@ -38551,7 +38551,7 @@
           "path": "inventory",
           "value": {
             "id": "id_1795371128629_ta7pz",
-            "name": "Комплект каменных нардов (заменённые)",
+            "name": "Груда песка",
             "desc": "",
             "comment": "",
             "stats": {
@@ -38566,7 +38566,7 @@
             "category": "other",
             "extraSlots": 0,
             "extraSlotsName": "",
-            "description": "",
+            "description": "Когда-то были нардами",
             "hiddenDescription": "",
             "condition": "",
             "slot": "",
@@ -39331,6 +39331,65 @@
                 "extraSections": []
               }
             ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "id_1795970690502_wkn9a",
+      "time": "29.11.2026, 19:44",
+      "text": "Сез.1.5 Сесс.33 | Чушка | Инвентарь | Правка «Груда песка»",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "update",
+          "path": "inventory",
+          "id": "id_1795371128629_ta7pz",
+          "oldValue": {
+            "id": "id_1795371128629_ta7pz",
+            "name": "Комплект каменных нардов (заменённые)",
+            "desc": "",
+            "comment": "",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "quantity": 1,
+            "log": [],
+            "revealed": true,
+            "category": "other",
+            "extraSlots": 0,
+            "extraSlotsName": "",
+            "description": "",
+            "hiddenDescription": "",
+            "condition": "",
+            "slot": "",
+            "obtained": ""
+          },
+          "value": {
+            "id": "id_1795371128629_ta7pz",
+            "name": "Груда песка",
+            "desc": "",
+            "comment": "",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "quantity": 1,
+            "log": [],
+            "revealed": true,
+            "category": "other",
+            "extraSlots": 0,
+            "extraSlotsName": "",
+            "description": "Когда-то были нардами",
+            "hiddenDescription": "",
+            "condition": "",
+            "slot": "",
+            "obtained": ""
           }
         }
       ]
