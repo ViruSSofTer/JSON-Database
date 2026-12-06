@@ -105,7 +105,7 @@
       "extraSlotsName": "",
       "description": "Способен поглотить 1 чиха Ариана.",
       "hiddenDescription": "",
-      "condition": "(находится у Айриса, воздушного элементала)",
+      "condition": "",
       "slot": "",
       "obtained": ""
     }
@@ -5894,7 +5894,7 @@
             "extraSlotsName": "",
             "description": "Способен поглотить 1 чиха Ариана.",
             "hiddenDescription": "",
-            "condition": "(находится у Айриса, воздушного элементала)",
+            "condition": "",
             "slot": "",
             "obtained": ""
           }
@@ -5953,7 +5953,7 @@
             "extraSlotsName": "",
             "description": "Способен поглотить 1 чиха Ариана.",
             "hiddenDescription": "",
-            "condition": "(находится у Айриса, воздушного элементала)",
+            "condition": "",
             "slot": "",
             "obtained": ""
           }
@@ -49545,6 +49545,65 @@
           "state": "Тело ниже шеи местами покрыто чёрной краской от алхимических экспериментов.\nВ левом плече заживает сквозная дыра."
         }
       }
+    },
+    {
+      "id": "id_1796579745276_n1ocz",
+      "time": "06.12.2026, 20:55",
+      "text": "Сез.1.5 Сесс.35 | Ариан | Экипировка | Правка «Каменный шлем (1/4)»",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "update",
+          "path": "equipment",
+          "id": "id_1793548549440_mr6bz",
+          "oldValue": {
+            "id": "id_1793548549440_mr6bz",
+            "name": "Каменный шлем (1/4)",
+            "desc": "Созданный Чушкой каменный шлем для Ариана. Шлем принимает на себя удары насморка изнутри.",
+            "comment": "",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "quantity": 1,
+            "log": [],
+            "revealed": true,
+            "category": "other",
+            "extraSlots": 0,
+            "extraSlotsName": "",
+            "description": "Способен поглотить 1 чиха Ариана.",
+            "hiddenDescription": "",
+            "condition": "(находится у Айриса, воздушного элементала)",
+            "slot": "",
+            "obtained": ""
+          },
+          "value": {
+            "id": "id_1793548549440_mr6bz",
+            "name": "Каменный шлем (1/4)",
+            "desc": "Созданный Чушкой каменный шлем для Ариана. Шлем принимает на себя удары насморка изнутри.",
+            "comment": "",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "quantity": 1,
+            "log": [],
+            "revealed": true,
+            "category": "other",
+            "extraSlots": 0,
+            "extraSlotsName": "",
+            "description": "Способен поглотить 1 чиха Ариана.",
+            "hiddenDescription": "",
+            "condition": "",
+            "slot": "",
+            "obtained": ""
+          }
+        }
+      ]
     }
   ],
   "achievements": [
