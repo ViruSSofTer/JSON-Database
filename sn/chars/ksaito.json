@@ -2,7 +2,7 @@
   "id": "ksaito",
   "isCompanion": false,
   "level": 7,
-  "xp": 70,
+  "xp": 73,
   "levelUpPoints": 0,
   "neurali": 88,
   "baseStats": {
@@ -255391,6 +255391,20 @@
       "time": "06.12.2026, 17:33",
       "text": "Сез.1.5 Сесс.35 | Модный Приговор Ксайто | Добавлена оценка: 1/20",
       "snapshot": []
+    },
+    {
+      "id": "id_1796798058978_33j2c",
+      "time": "09.12.2026, 09:34",
+      "text": "Сез.1.5 Сесс.35 | Ксайто | Опыт: +3 XP",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "replace",
+          "path": "xp",
+          "oldValue": 70,
+          "value": 73
+        }
+      ]
     }
   ],
   "name": "Ксайто",
