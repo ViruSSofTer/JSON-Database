@@ -249,29 +249,6 @@
       "quantity": 1,
       "log": [],
       "revealed": true
-    },
-    {
-      "id": "id_1795413771686_ux7zs",
-      "name": "Каменный воланчик для бадминтона",
-      "desc": "",
-      "comment": "",
-      "stats": {
-        "hp": 0,
-        "str": 0,
-        "agi": 0,
-        "int": 0
-      },
-      "quantity": 1,
-      "log": [],
-      "category": "other",
-      "extraSlots": 0,
-      "extraSlotsName": "",
-      "description": "Чётко подходит в небольшую полость во лбу Чушки",
-      "hiddenDescription": "",
-      "condition": "",
-      "slot": "",
-      "obtained": "",
-      "revealed": true
     }
   ],
   "extraSections": [
@@ -340,6 +317,29 @@
           "obtained": "\"Добыт\" Решалами в Фортунаре для штурма Министерства.",
           "quantity": 1,
           "log": []
+        },
+        {
+          "id": "id_1795413771686_ux7zs",
+          "name": "Каменный воланчик для бадминтона",
+          "desc": "",
+          "comment": "",
+          "stats": {
+            "hp": 0,
+            "str": 0,
+            "agi": 0,
+            "int": 0
+          },
+          "quantity": 1,
+          "log": [],
+          "category": "other",
+          "extraSlots": 0,
+          "extraSlotsName": "",
+          "description": "Чётко подходит в небольшую полость во лбу Чушки",
+          "hiddenDescription": "",
+          "condition": "",
+          "slot": "",
+          "obtained": "",
+          "revealed": true
         }
       ]
     }
@@ -7420,6 +7420,157 @@
                 "log": [],
                 "revealed": true,
                 "extraSections": []
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "id_1796897944321_rldy2",
+      "time": "10.12.2026, 13:19",
+      "text": "Сез.1.5 Сесс.35 | Чушка | Перемещено «Каменный воланчик для бадминтона»: Инвентарь → Доп. слоты: id_1796897426626_7ixhe",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "remove",
+          "path": "inventory",
+          "id": "id_1795413771686_ux7zs",
+          "oldValue": {
+            "id": "id_1795413771686_ux7zs",
+            "name": "Каменный воланчик для бадминтона",
+            "desc": "",
+            "comment": "",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "quantity": 1,
+            "log": [],
+            "category": "other",
+            "extraSlots": 0,
+            "extraSlotsName": "",
+            "description": "Чётко подходит в небольшую полость во лбу Чушки",
+            "hiddenDescription": "",
+            "condition": "",
+            "slot": "",
+            "obtained": "",
+            "revealed": true
+          }
+        },
+        {
+          "op": "updateSection",
+          "id": "id_1796897426626_7ixhe",
+          "oldValue": {
+            "id": "id_1796897426626_7ixhe",
+            "name": "Арканное кольцо",
+            "sourceItemId": "id_1790881175707_hfw9v",
+            "capacity": 10,
+            "items": [
+              {
+                "id": "id_1795975252924_iaarm",
+                "name": "Почти самое свежее мясо",
+                "desc": "",
+                "comment": "Запас мяса с рынка Храгварда, почти самое свежее. Хватит на неделю, а то и больше!",
+                "stats": {
+                  "hp": 0,
+                  "str": 0,
+                  "agi": 0,
+                  "int": 0
+                },
+                "quantity": 1,
+                "log": [],
+                "revealed": true
+              },
+              {
+                "id": "id_1790919999980_fpt3z",
+                "itemId": "id_1790919905730_bdc1r",
+                "name": "Магический ковёр",
+                "category": "other",
+                "stats": {
+                  "hp": 0,
+                  "str": 0,
+                  "agi": 0,
+                  "int": 0
+                },
+                "extraSlots": 0,
+                "extraSlotsName": "",
+                "description": "",
+                "hiddenDescription": "Неизвестный предмет",
+                "condition": "Сильно повреждённый",
+                "revealed": true,
+                "obtained": "\"Добыт\" Решалами в Фортунаре для штурма Министерства.",
+                "quantity": 1,
+                "log": []
+              }
+            ]
+          },
+          "value": {
+            "id": "id_1796897426626_7ixhe",
+            "name": "Арканное кольцо",
+            "sourceItemId": "id_1790881175707_hfw9v",
+            "capacity": 10,
+            "items": [
+              {
+                "id": "id_1795975252924_iaarm",
+                "name": "Почти самое свежее мясо",
+                "desc": "",
+                "comment": "Запас мяса с рынка Храгварда, почти самое свежее. Хватит на неделю, а то и больше!",
+                "stats": {
+                  "hp": 0,
+                  "str": 0,
+                  "agi": 0,
+                  "int": 0
+                },
+                "quantity": 1,
+                "log": [],
+                "revealed": true
+              },
+              {
+                "id": "id_1790919999980_fpt3z",
+                "itemId": "id_1790919905730_bdc1r",
+                "name": "Магический ковёр",
+                "category": "other",
+                "stats": {
+                  "hp": 0,
+                  "str": 0,
+                  "agi": 0,
+                  "int": 0
+                },
+                "extraSlots": 0,
+                "extraSlotsName": "",
+                "description": "",
+                "hiddenDescription": "Неизвестный предмет",
+                "condition": "Сильно повреждённый",
+                "revealed": true,
+                "obtained": "\"Добыт\" Решалами в Фортунаре для штурма Министерства.",
+                "quantity": 1,
+                "log": []
+              },
+              {
+                "id": "id_1795413771686_ux7zs",
+                "name": "Каменный воланчик для бадминтона",
+                "desc": "",
+                "comment": "",
+                "stats": {
+                  "hp": 0,
+                  "str": 0,
+                  "agi": 0,
+                  "int": 0
+                },
+                "quantity": 1,
+                "log": [],
+                "category": "other",
+                "extraSlots": 0,
+                "extraSlotsName": "",
+                "description": "Чётко подходит в небольшую полость во лбу Чушки",
+                "hiddenDescription": "",
+                "condition": "",
+                "slot": "",
+                "obtained": "",
+                "revealed": true
               }
             ]
           }
