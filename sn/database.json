@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T10:18:19.427Z",
+  "updatedAt": "2026-12-10T10:18:21.559Z",
   "items": [
     {
       "id": "id_1790914387866_gj5yt",
@@ -636,29 +636,6 @@
     }
   ],
   "commonPool": [
-    {
-      "id": "id_1795413771686_ux7zs",
-      "name": "Каменный воланчик для бадминтона",
-      "desc": "",
-      "comment": "",
-      "stats": {
-        "hp": 0,
-        "str": 0,
-        "agi": 0,
-        "int": 0
-      },
-      "quantity": 1,
-      "log": [],
-      "category": "other",
-      "extraSlots": 0,
-      "extraSlotsName": "",
-      "description": "Чётко подходит в небольшую полость во лбу Чушки",
-      "hiddenDescription": "",
-      "condition": "",
-      "slot": "",
-      "obtained": "",
-      "revealed": true
-    },
     {
       "id": "id_1795975252924_iaarm",
       "name": "Почти самое свежее мясо",
