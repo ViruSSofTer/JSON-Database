@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T10:18:06.150Z",
+  "updatedAt": "2026-12-10T10:18:12.187Z",
   "items": [
     {
       "id": "id_1790914387866_gj5yt",
@@ -636,30 +636,6 @@
     }
   ],
   "commonPool": [
-    {
-      "id": "id_1792928655810_l4wen",
-      "itemId": "id_1792928655810_gsrky",
-      "name": "Огнемёт Авалессии",
-      "category": "weapon",
-      "stats": {
-        "hp": 0,
-        "str": 0,
-        "agi": 0,
-        "int": 0
-      },
-      "extraSlots": 0,
-      "extraSlotsName": "",
-      "description": "Кустарно собранный огнемёт. Тяжёлый.",
-      "hiddenDescription": "Неизвестный предмет",
-      "condition": "",
-      "slot": "",
-      "revealed": true,
-      "obtained": "",
-      "quantity": 1,
-      "log": [],
-      "extraSections": [],
-      "comment": ""
-    },
     {
       "id": "id_1795371530658_6phnm",
       "name": "Ключ от комнаты в таверне",
