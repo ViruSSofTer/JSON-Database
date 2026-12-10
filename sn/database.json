@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T10:18:12.187Z",
+  "updatedAt": "2026-12-10T10:18:14.379Z",
   "items": [
     {
       "id": "id_1790914387866_gj5yt",
@@ -650,27 +650,6 @@
       "quantity": 1,
       "log": [],
       "revealed": true
-    },
-    {
-      "id": "id_1790919999980_fpt3z",
-      "itemId": "id_1790919905730_bdc1r",
-      "name": "Магический ковёр",
-      "category": "other",
-      "stats": {
-        "hp": 0,
-        "str": 0,
-        "agi": 0,
-        "int": 0
-      },
-      "extraSlots": 0,
-      "extraSlotsName": "",
-      "description": "",
-      "hiddenDescription": "Неизвестный предмет",
-      "condition": "Сильно повреждённый",
-      "revealed": true,
-      "obtained": "\"Добыт\" Решалами в Фортунаре для штурма Министерства.",
-      "quantity": 1,
-      "log": []
     },
     {
       "id": "id_1795413771686_ux7zs",
