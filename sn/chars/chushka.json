@@ -236,22 +236,6 @@
       "revealed": true
     },
     {
-      "id": "id_1795413822415_nmo08",
-      "name": "Каменная ракетка для бадминтона",
-      "desc": "",
-      "comment": "",
-      "stats": {
-        "hp": 0,
-        "str": 0,
-        "agi": 0,
-        "int": 0
-      },
-      "quantity": 1,
-      "log": [],
-      "revealed": true,
-      "extraSections": []
-    },
-    {
       "id": "id_1795371530658_6phnm",
       "name": "Ключ от комнаты в таверне",
       "desc": "",
@@ -296,7 +280,24 @@
       "name": "Карманы одежды",
       "sourceItemId": "id_1790879600989_kg3zt",
       "capacity": 1,
-      "items": []
+      "items": [
+        {
+          "id": "id_1795413822415_nmo08",
+          "name": "Каменная ракетка для бадминтона",
+          "desc": "",
+          "comment": "",
+          "stats": {
+            "hp": 0,
+            "str": 0,
+            "agi": 0,
+            "int": 0
+          },
+          "quantity": 1,
+          "log": [],
+          "revealed": true,
+          "extraSections": []
+        }
+      ]
     },
     {
       "id": "id_1796897426626_7ixhe",
@@ -7355,6 +7356,70 @@
                 "obtained": "\"Добыт\" Решалами в Фортунаре для штурма Министерства.",
                 "quantity": 1,
                 "log": []
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "id_1796897934282_m00hb",
+      "time": "10.12.2026, 13:18",
+      "text": "Сез.1.5 Сесс.35 | Чушка | Перемещено «Каменная ракетка для бадминтона»: Инвентарь → Доп. слоты: id_1796897426626_0oyee",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "remove",
+          "path": "inventory",
+          "id": "id_1795413822415_nmo08",
+          "oldValue": {
+            "id": "id_1795413822415_nmo08",
+            "name": "Каменная ракетка для бадминтона",
+            "desc": "",
+            "comment": "",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "quantity": 1,
+            "log": [],
+            "revealed": true,
+            "extraSections": []
+          }
+        },
+        {
+          "op": "updateSection",
+          "id": "id_1796897426626_0oyee",
+          "oldValue": {
+            "id": "id_1796897426626_0oyee",
+            "name": "Карманы одежды",
+            "sourceItemId": "id_1790879600989_kg3zt",
+            "capacity": 1,
+            "items": []
+          },
+          "value": {
+            "id": "id_1796897426626_0oyee",
+            "name": "Карманы одежды",
+            "sourceItemId": "id_1790879600989_kg3zt",
+            "capacity": 1,
+            "items": [
+              {
+                "id": "id_1795413822415_nmo08",
+                "name": "Каменная ракетка для бадминтона",
+                "desc": "",
+                "comment": "",
+                "stats": {
+                  "hp": 0,
+                  "str": 0,
+                  "agi": 0,
+                  "int": 0
+                },
+                "quantity": 1,
+                "log": [],
+                "revealed": true,
+                "extraSections": []
               }
             ]
           }
