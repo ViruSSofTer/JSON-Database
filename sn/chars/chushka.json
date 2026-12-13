@@ -106,28 +106,6 @@
       "obtained": "",
       "quantity": 1,
       "log": []
-    },
-    {
-      "id": "id_1790881175707_hfw9v",
-      "itemId": "id_1790864452298_4fe6v",
-      "name": "Арканное кольцо малое",
-      "category": "other",
-      "stats": {
-        "hp": 0,
-        "str": 0,
-        "agi": 0,
-        "int": 0
-      },
-      "extraSlots": 10,
-      "extraSlotsName": "Арканное кольцо",
-      "description": "",
-      "hiddenDescription": "Неизвестный предмет",
-      "condition": "",
-      "revealed": true,
-      "obtained": "Выдано братьями-капитанами в дар",
-      "log": [],
-      "quantity": 1,
-      "slot": "палец"
     }
   ],
   "inventory": [
@@ -249,6 +227,28 @@
       "quantity": 1,
       "log": [],
       "revealed": true
+    },
+    {
+      "id": "id_1790881175707_hfw9v",
+      "itemId": "id_1790864452298_4fe6v",
+      "name": "Арканное кольцо малое",
+      "category": "other",
+      "stats": {
+        "hp": 0,
+        "str": 0,
+        "agi": 0,
+        "int": 0
+      },
+      "extraSlots": 10,
+      "extraSlotsName": "Арканное кольцо",
+      "description": "",
+      "hiddenDescription": "Неизвестный предмет",
+      "condition": "",
+      "revealed": true,
+      "obtained": "Выдано братьями-капитанами в дар",
+      "log": [],
+      "quantity": 1,
+      "slot": "палец"
     }
   ],
   "extraSections": [
@@ -275,13 +275,6 @@
           "extraSections": []
         }
       ]
-    },
-    {
-      "id": "id_1797189867193_e0i72",
-      "name": "Арканное кольцо",
-      "sourceItemId": "id_1790881175707_hfw9v",
-      "capacity": 10,
-      "items": []
     }
   ],
   "active": [
@@ -7567,77 +7560,6 @@
       "id": "id_1797182488531_h9amw",
       "time": "13.12.2026, 20:21",
       "text": "Сез.1.5 Сесс.36 | Чушка | Тренировки (в процессе) | Отправлено «Арканное кольцо малое» в общак | В Общак перемещено предметов: 3"
-    },
-    {
-      "id": "id_1797189867194_4915w",
-      "time": "13.12.2026, 22:24",
-      "text": "Сез.1.5 Сесс.36 | Чушка | Перемещено «Арканное кольцо малое»: Инвентарь → Экипировка",
-      "type": "delta",
-      "delta": [
-        {
-          "op": "add",
-          "path": "equipment",
-          "value": {
-            "id": "id_1790881175707_hfw9v",
-            "itemId": "id_1790864452298_4fe6v",
-            "name": "Арканное кольцо малое",
-            "category": "other",
-            "stats": {
-              "hp": 0,
-              "str": 0,
-              "agi": 0,
-              "int": 0
-            },
-            "extraSlots": 10,
-            "extraSlotsName": "Арканное кольцо",
-            "description": "",
-            "hiddenDescription": "Неизвестный предмет",
-            "condition": "",
-            "revealed": true,
-            "obtained": "Выдано братьями-капитанами в дар",
-            "log": [],
-            "quantity": 1,
-            "slot": "палец"
-          }
-        },
-        {
-          "op": "remove",
-          "path": "inventory",
-          "id": "id_1790881175707_hfw9v",
-          "oldValue": {
-            "id": "id_1790881175707_hfw9v",
-            "itemId": "id_1790864452298_4fe6v",
-            "name": "Арканное кольцо малое",
-            "category": "other",
-            "stats": {
-              "hp": 0,
-              "str": 0,
-              "agi": 0,
-              "int": 0
-            },
-            "extraSlots": 10,
-            "extraSlotsName": "Арканное кольцо",
-            "description": "",
-            "hiddenDescription": "Неизвестный предмет",
-            "condition": "",
-            "revealed": true,
-            "obtained": "Выдано братьями-капитанами в дар",
-            "log": [],
-            "quantity": 1,
-            "slot": "палец"
-          }
-        },
-        {
-          "op": "addSection",
-          "value": {
-            "id": "id_1797189867193_e0i72",
-            "name": "Арканное кольцо",
-            "sourceItemId": "id_1790881175707_hfw9v",
-            "capacity": 10,
-            "items": []
-          }
-        }
-      ]
     }
   ],
   "achievements": [
