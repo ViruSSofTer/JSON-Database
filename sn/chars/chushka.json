@@ -272,27 +272,6 @@
       "slot": "",
       "obtained": "",
       "revealed": true
-    },
-    {
-      "id": "id_1790919999980_fpt3z",
-      "itemId": "id_1790919905730_bdc1r",
-      "name": "Магический ковёр",
-      "category": "other",
-      "stats": {
-        "hp": 0,
-        "str": 0,
-        "agi": 0,
-        "int": 0
-      },
-      "extraSlots": 0,
-      "extraSlotsName": "",
-      "description": "",
-      "hiddenDescription": "Неизвестный предмет",
-      "condition": "Сильно повреждённый",
-      "revealed": true,
-      "obtained": "\"Добыт\" Решалами в Фортунаре для штурма Министерства.",
-      "quantity": 1,
-      "log": []
     }
   ],
   "extraSections": [
@@ -325,7 +304,29 @@
       "name": "Арканное кольцо",
       "sourceItemId": "id_1790881175707_hfw9v",
       "capacity": 10,
-      "items": []
+      "items": [
+        {
+          "id": "id_1790919999980_fpt3z",
+          "itemId": "id_1790919905730_bdc1r",
+          "name": "Магический ковёр",
+          "category": "other",
+          "stats": {
+            "hp": 0,
+            "str": 0,
+            "agi": 0,
+            "int": 0
+          },
+          "extraSlots": 0,
+          "extraSlotsName": "",
+          "description": "",
+          "hiddenDescription": "Неизвестный предмет",
+          "condition": "Сильно повреждённый",
+          "revealed": true,
+          "obtained": "\"Добыт\" Решалами в Фортунаре для штурма Министерства.",
+          "quantity": 1,
+          "log": []
+        }
+      ]
     }
   ],
   "active": [
@@ -7700,6 +7701,80 @@
       "time": "13.12.2026, 22:33",
       "text": "Сез.1.5 Сесс.36 | Общак | Убрано «Почти самое свежее мясо»",
       "snapshot": null
+    },
+    {
+      "id": "id_1797190427198_dud1v",
+      "time": "13.12.2026, 22:33",
+      "text": "Сез.1.5 Сесс.36 | Чушка | Перемещено «Магический ковёр»: Инвентарь → Доп. слоты: id_1797190387568_u8298",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "remove",
+          "path": "inventory",
+          "id": "id_1790919999980_fpt3z",
+          "oldValue": {
+            "id": "id_1790919999980_fpt3z",
+            "itemId": "id_1790919905730_bdc1r",
+            "name": "Магический ковёр",
+            "category": "other",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "extraSlots": 0,
+            "extraSlotsName": "",
+            "description": "",
+            "hiddenDescription": "Неизвестный предмет",
+            "condition": "Сильно повреждённый",
+            "revealed": true,
+            "obtained": "\"Добыт\" Решалами в Фортунаре для штурма Министерства.",
+            "quantity": 1,
+            "log": []
+          }
+        },
+        {
+          "op": "updateSection",
+          "id": "id_1797190387568_u8298",
+          "oldValue": {
+            "id": "id_1797190387568_u8298",
+            "name": "Арканное кольцо",
+            "sourceItemId": "id_1790881175707_hfw9v",
+            "capacity": 10,
+            "items": []
+          },
+          "value": {
+            "id": "id_1797190387568_u8298",
+            "name": "Арканное кольцо",
+            "sourceItemId": "id_1790881175707_hfw9v",
+            "capacity": 10,
+            "items": [
+              {
+                "id": "id_1790919999980_fpt3z",
+                "itemId": "id_1790919905730_bdc1r",
+                "name": "Магический ковёр",
+                "category": "other",
+                "stats": {
+                  "hp": 0,
+                  "str": 0,
+                  "agi": 0,
+                  "int": 0
+                },
+                "extraSlots": 0,
+                "extraSlotsName": "",
+                "description": "",
+                "hiddenDescription": "Неизвестный предмет",
+                "condition": "Сильно повреждённый",
+                "revealed": true,
+                "obtained": "\"Добыт\" Решалами в Фортунаре для штурма Министерства.",
+                "quantity": 1,
+                "log": []
+              }
+            ]
+          }
+        }
+      ]
     }
   ],
   "achievements": [
