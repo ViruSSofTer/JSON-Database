@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T18:10:17.639Z",
+  "updatedAt": "2026-12-13T19:33:25.991Z",
   "items": [
     {
       "id": "id_1790914387866_gj5yt",
@@ -671,29 +671,6 @@
       "obtained": "\"Добыт\" Решалами в Фортунаре для штурма Министерства.",
       "quantity": 1,
       "log": []
-    },
-    {
-      "id": "id_1795413771686_ux7zs",
-      "name": "Каменный воланчик для бадминтона",
-      "desc": "",
-      "comment": "",
-      "stats": {
-        "hp": 0,
-        "str": 0,
-        "agi": 0,
-        "int": 0
-      },
-      "quantity": 1,
-      "log": [],
-      "category": "other",
-      "extraSlots": 0,
-      "extraSlotsName": "",
-      "description": "Чётко подходит в небольшую полость во лбу Чушки",
-      "hiddenDescription": "",
-      "condition": "",
-      "slot": "",
-      "obtained": "",
-      "revealed": true
     }
   ]
 }
