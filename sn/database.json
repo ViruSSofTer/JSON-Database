@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T10:18:23.691Z",
+  "updatedAt": "2026-12-13T17:21:29.141Z",
   "items": [
     {
       "id": "id_1790914387866_gj5yt",
@@ -635,5 +635,87 @@
       "known": true
     }
   ],
-  "commonPool": []
+  "commonPool": [
+    {
+      "id": "id_1790881175707_hfw9v",
+      "itemId": "id_1790864452298_4fe6v",
+      "name": "Арканное кольцо малое",
+      "category": "other",
+      "stats": {
+        "hp": 0,
+        "str": 0,
+        "agi": 0,
+        "int": 0
+      },
+      "extraSlots": 10,
+      "extraSlotsName": "Арканное кольцо",
+      "description": "",
+      "hiddenDescription": "Неизвестный предмет",
+      "condition": "",
+      "revealed": true,
+      "obtained": "Выдано братьями-капитанами в дар",
+      "log": [],
+      "quantity": 1,
+      "slot": "палец"
+    },
+    {
+      "id": "id_1795975252924_iaarm",
+      "name": "Почти самое свежее мясо",
+      "desc": "",
+      "comment": "Запас мяса с рынка Храгварда, почти самое свежее. Хватит на неделю, а то и больше!",
+      "stats": {
+        "hp": 0,
+        "str": 0,
+        "agi": 0,
+        "int": 0
+      },
+      "quantity": 1,
+      "log": [],
+      "revealed": true
+    },
+    {
+      "id": "id_1790919999980_fpt3z",
+      "itemId": "id_1790919905730_bdc1r",
+      "name": "Магический ковёр",
+      "category": "other",
+      "stats": {
+        "hp": 0,
+        "str": 0,
+        "agi": 0,
+        "int": 0
+      },
+      "extraSlots": 0,
+      "extraSlotsName": "",
+      "description": "",
+      "hiddenDescription": "Неизвестный предмет",
+      "condition": "Сильно повреждённый",
+      "revealed": true,
+      "obtained": "\"Добыт\" Решалами в Фортунаре для штурма Министерства.",
+      "quantity": 1,
+      "log": []
+    },
+    {
+      "id": "id_1795413771686_ux7zs",
+      "name": "Каменный воланчик для бадминтона",
+      "desc": "",
+      "comment": "",
+      "stats": {
+        "hp": 0,
+        "str": 0,
+        "agi": 0,
+        "int": 0
+      },
+      "quantity": 1,
+      "log": [],
+      "category": "other",
+      "extraSlots": 0,
+      "extraSlotsName": "",
+      "description": "Чётко подходит в небольшую полость во лбу Чушки",
+      "hiddenDescription": "",
+      "condition": "",
+      "slot": "",
+      "obtained": "",
+      "revealed": true
+    }
+  ]
 }
