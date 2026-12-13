@@ -274,28 +274,6 @@
       "quantity": 1,
       "log": [],
       "comment": "Прочитана Арианом"
-    },
-    {
-      "id": "id_1790881175707_hfw9v",
-      "itemId": "id_1790864452298_4fe6v",
-      "name": "Арканное кольцо малое",
-      "category": "other",
-      "stats": {
-        "hp": 0,
-        "str": 0,
-        "agi": 0,
-        "int": 0
-      },
-      "extraSlots": 10,
-      "extraSlotsName": "Арканное кольцо",
-      "description": "",
-      "hiddenDescription": "Неизвестный предмет",
-      "condition": "",
-      "revealed": true,
-      "obtained": "Выдано братьями-капитанами в дар",
-      "log": [],
-      "quantity": 1,
-      "slot": "палец"
     }
   ],
   "extraSections": [
@@ -13807,6 +13785,11 @@
           }
         }
       ]
+    },
+    {
+      "id": "id_1797185539623_qucuu",
+      "time": "13.12.2026, 21:12",
+      "text": "Сез.1.5 Сесс.36 | Ксайто | Передано «Арканное кольцо малое» → Чушка"
     }
   ],
   "name": "Ксайто",
