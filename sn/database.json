@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T17:21:29.141Z",
+  "updatedAt": "2026-12-13T18:10:17.639Z",
   "items": [
     {
       "id": "id_1790914387866_gj5yt",
@@ -636,28 +636,6 @@
     }
   ],
   "commonPool": [
-    {
-      "id": "id_1790881175707_hfw9v",
-      "itemId": "id_1790864452298_4fe6v",
-      "name": "Арканное кольцо малое",
-      "category": "other",
-      "stats": {
-        "hp": 0,
-        "str": 0,
-        "agi": 0,
-        "int": 0
-      },
-      "extraSlots": 10,
-      "extraSlotsName": "Арканное кольцо",
-      "description": "",
-      "hiddenDescription": "Неизвестный предмет",
-      "condition": "",
-      "revealed": true,
-      "obtained": "Выдано братьями-капитанами в дар",
-      "log": [],
-      "quantity": 1,
-      "slot": "палец"
-    },
     {
       "id": "id_1795975252924_iaarm",
       "name": "Почти самое свежее мясо",
