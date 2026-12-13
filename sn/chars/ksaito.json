@@ -2,7 +2,7 @@
   "id": "ksaito",
   "isCompanion": false,
   "level": 7,
-  "xp": 73,
+  "xp": 75,
   "levelUpPoints": 0,
   "neurali": 88,
   "baseStats": {
@@ -13790,6 +13790,20 @@
       "id": "id_1797185539623_qucuu",
       "time": "13.12.2026, 21:12",
       "text": "Сез.1.5 Сесс.36 | Ксайто | Передано «Арканное кольцо малое» → Чушка"
+    },
+    {
+      "id": "id_1797190501442_wnmbj",
+      "time": "13.12.2026, 22:35",
+      "text": "Сез.1.5 Сесс.36 | Ксайто | Опыт: +2 XP",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "replace",
+          "path": "xp",
+          "oldValue": 73,
+          "value": 75
+        }
+      ]
     }
   ],
   "name": "Ксайто",
