@@ -8,7 +8,7 @@
   "personality": "Романтик",
   "background": "Амнезиак с загадочным прошлым...",
   "level": 7,
-  "xp": 92,
+  "xp": 93,
   "levelUpPoints": 1,
   "neurali": 0,
   "baseStats": {
@@ -6987,6 +6987,20 @@
             "category": "other",
             "log": []
           }
+        }
+      ]
+    },
+    {
+      "id": "id_1797619430834_y8nx1",
+      "time": "18.12.2026, 21:43",
+      "text": "Сез.1.5 Сесс.37 | Ариан | Опыт: +1 XP",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "replace",
+          "path": "xp",
+          "oldValue": 92,
+          "value": 93
         }
       ]
     }
