@@ -165,7 +165,7 @@
       },
       "extraSlots": 0,
       "extraSlotsName": "",
-      "description": "",
+      "description": "Сделана из железа и позолочена",
       "hiddenDescription": "Неизвестный предмет",
       "condition": "Дорогая",
       "revealed": true,
@@ -8419,6 +8419,65 @@
                 "revealed": true
               }
             ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "id_1797613141296_slann",
+      "time": "18.12.2026, 19:59",
+      "text": "Сез.1.5 Сесс.37 | Чушка | Инвентарь | Правка «Декоративная статуэтка»",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "update",
+          "path": "inventory",
+          "id": "id_1791220580073_dupds",
+          "oldValue": {
+            "id": "id_1791220580073_dupds",
+            "itemId": "id_1791220544411_gkx6x",
+            "name": "Декоративная статуэтка",
+            "category": "valuable",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "extraSlots": 0,
+            "extraSlotsName": "",
+            "description": "",
+            "hiddenDescription": "Неизвестный предмет",
+            "condition": "Дорогая",
+            "revealed": true,
+            "obtained": "Получена от Арии во время тренировки",
+            "quantity": 1,
+            "log": [],
+            "slot": "",
+            "comment": "Со слов Арии, можно загнать тысячи за две."
+          },
+          "value": {
+            "id": "id_1791220580073_dupds",
+            "itemId": "id_1791220544411_gkx6x",
+            "name": "Декоративная статуэтка",
+            "category": "valuable",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "extraSlots": 0,
+            "extraSlotsName": "",
+            "description": "Сделана из железа и позолочена",
+            "hiddenDescription": "Неизвестный предмет",
+            "condition": "Дорогая",
+            "revealed": true,
+            "obtained": "Получена от Арии во время тренировки",
+            "quantity": 1,
+            "log": [],
+            "slot": "",
+            "comment": "Со слов Арии, можно загнать тысячи за две."
           }
         }
       ]
