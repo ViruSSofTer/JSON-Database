@@ -214,6 +214,23 @@
       "quantity": 1,
       "log": [],
       "comment": ""
+    },
+    {
+      "id": "id_1797616348748_u2mn8",
+      "name": "Идеальная отбивная Чушки",
+      "desc": "",
+      "comment": "",
+      "stats": {
+        "hp": 0,
+        "str": 0,
+        "agi": 0,
+        "int": 0
+      },
+      "quantity": 1,
+      "description": "",
+      "revealed": true,
+      "category": "other",
+      "log": []
     }
   ],
   "extraSections": [
@@ -6940,6 +6957,35 @@
             "str": -1,
             "agi": 3,
             "int": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "id_1797616348748_gcvro",
+      "time": "18.12.2026, 20:52",
+      "text": "Сез.1.5 Сесс.37 | Ариан | Инвентарь | Добавлено «Идеальная отбивная Чушки»",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "add",
+          "path": "inventory",
+          "value": {
+            "id": "id_1797616348748_u2mn8",
+            "name": "Идеальная отбивная Чушки",
+            "desc": "",
+            "comment": "",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "quantity": 1,
+            "description": "",
+            "revealed": true,
+            "category": "other",
+            "log": []
           }
         }
       ]
