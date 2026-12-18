@@ -8,7 +8,7 @@
   "personality": "Перфекционист",
   "background": "Амнезиак с загадочным прошлым...",
   "level": 7,
-  "xp": 85,
+  "xp": 87,
   "levelUpPoints": 0,
   "neurali": 0,
   "baseStats": {
@@ -9814,6 +9814,20 @@
               }
             ]
           }
+        }
+      ]
+    },
+    {
+      "id": "id_1797619419691_wic3a",
+      "time": "18.12.2026, 21:43",
+      "text": "Сез.1.5 Сесс.37 | Чушка | Опыт: +2 XP",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "replace",
+          "path": "xp",
+          "oldValue": 85,
+          "value": 87
         }
       ]
     }
