@@ -143,8 +143,14 @@
       "quantity": 1,
       "description": "Кухонные перчатки для работы с продуктами. Концы пальцев порваны когтями.",
       "revealed": true,
-      "category": "other",
-      "log": []
+      "category": "equipment",
+      "log": [],
+      "extraSlots": 0,
+      "extraSlotsName": "",
+      "hiddenDescription": "",
+      "condition": "",
+      "slot": "перчатки",
+      "obtained": ""
     }
   ],
   "inventory": [
@@ -9878,6 +9884,59 @@
             "revealed": true,
             "category": "other",
             "log": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "id_1798383057270_3wja2",
+      "time": "27.12.2026, 17:50",
+      "text": "Сез.1.5 Сесс.38 | Чушка | Экипировка | Правка «Рабочие перчатки» (слот: \"—\" → \"перчатки\")",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "update",
+          "path": "equipment",
+          "id": "id_1798383029561_1u4pn",
+          "oldValue": {
+            "id": "id_1798383029561_1u4pn",
+            "name": "Рабочие перчатки",
+            "desc": "Кухонные перчатки для работы с продуктами. Концы пальцев порваны когтями.",
+            "comment": "",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "quantity": 1,
+            "description": "Кухонные перчатки для работы с продуктами. Концы пальцев порваны когтями.",
+            "revealed": true,
+            "category": "other",
+            "log": []
+          },
+          "value": {
+            "id": "id_1798383029561_1u4pn",
+            "name": "Рабочие перчатки",
+            "desc": "Кухонные перчатки для работы с продуктами. Концы пальцев порваны когтями.",
+            "comment": "",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "quantity": 1,
+            "description": "Кухонные перчатки для работы с продуктами. Концы пальцев порваны когтями.",
+            "revealed": true,
+            "category": "equipment",
+            "log": [],
+            "extraSlots": 0,
+            "extraSlotsName": "",
+            "hiddenDescription": "",
+            "condition": "",
+            "slot": "перчатки",
+            "obtained": ""
           }
         }
       ]
