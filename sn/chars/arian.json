@@ -205,7 +205,7 @@
       },
       "extraSlots": 0,
       "extraSlotsName": "",
-      "description": "Способен ловить мостров",
+      "description": "Способен ловить монстров. Применение шара является дополнительным действием.",
       "hiddenDescription": "Неизвестный предмет",
       "condition": "вместилище Тони",
       "slot": "",
@@ -7007,6 +7007,65 @@
       "id": "id_1798386982657_ceotp",
       "time": "27.12.2026, 18:56",
       "text": "Сез.1.5 Сесс.38 | Ариан | Передано «Каменная ракетка для бадминтона» → Чушка"
+    },
+    {
+      "id": "id_1798388695808_ucd3y",
+      "time": "27.12.2026, 19:24",
+      "text": "Сез.1.5 Сесс.38 | Ариан | Инвентарь | Правка «Нескопираченный шар»",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "update",
+          "path": "inventory",
+          "id": "id_1792928883363_sroam",
+          "oldValue": {
+            "id": "id_1792928883363_sroam",
+            "itemId": "id_1792928883363_jv1i4",
+            "name": "Нескопираченный шар",
+            "category": "consumable",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "extraSlots": 0,
+            "extraSlotsName": "",
+            "description": "Способен ловить мостров",
+            "hiddenDescription": "Неизвестный предмет",
+            "condition": "вместилище Тони",
+            "slot": "",
+            "revealed": true,
+            "obtained": "",
+            "quantity": 1,
+            "log": [],
+            "comment": ""
+          },
+          "value": {
+            "id": "id_1792928883363_sroam",
+            "itemId": "id_1792928883363_jv1i4",
+            "name": "Нескопираченный шар",
+            "category": "consumable",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "extraSlots": 0,
+            "extraSlotsName": "",
+            "description": "Способен ловить монстров. Применение шара является дополнительным действием.",
+            "hiddenDescription": "Неизвестный предмет",
+            "condition": "вместилище Тони",
+            "slot": "",
+            "revealed": true,
+            "obtained": "",
+            "quantity": 1,
+            "log": [],
+            "comment": ""
+          }
+        }
+      ]
     }
   ],
   "achievements": [
