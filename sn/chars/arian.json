@@ -231,21 +231,6 @@
       "revealed": true,
       "category": "other",
       "log": []
-    },
-    {
-      "id": "id_1795371530658_6phnm",
-      "name": "Ключ от комнаты в таверне",
-      "desc": "",
-      "comment": "",
-      "stats": {
-        "hp": 0,
-        "str": 0,
-        "agi": 0,
-        "int": 0
-      },
-      "quantity": 1,
-      "log": [],
-      "revealed": true
     }
   ],
   "extraSections": [
@@ -254,7 +239,23 @@
       "name": "слоты одежды",
       "sourceItemId": "id_1792608575281_vu3f8",
       "capacity": 1,
-      "items": []
+      "items": [
+        {
+          "id": "id_1795371530658_6phnm",
+          "name": "Ключ от комнаты в таверне",
+          "desc": "",
+          "comment": "",
+          "stats": {
+            "hp": 0,
+            "str": 0,
+            "agi": 0,
+            "int": 0
+          },
+          "quantity": 1,
+          "log": [],
+          "revealed": true
+        }
+      ]
     }
   ],
   "active": [
@@ -7063,6 +7064,68 @@
             "quantity": 1,
             "log": [],
             "comment": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "id_1798397883873_ha2u1",
+      "time": "27.12.2026, 21:58",
+      "text": "Сез.1.5 Сесс.38 | Ариан | Перемещено «Ключ от комнаты в таверне»: Инвентарь → Доп. слоты: id_1792608575281_5t96k",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "remove",
+          "path": "inventory",
+          "id": "id_1795371530658_6phnm",
+          "oldValue": {
+            "id": "id_1795371530658_6phnm",
+            "name": "Ключ от комнаты в таверне",
+            "desc": "",
+            "comment": "",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "quantity": 1,
+            "log": [],
+            "revealed": true
+          }
+        },
+        {
+          "op": "updateSection",
+          "id": "id_1792608575281_5t96k",
+          "oldValue": {
+            "id": "id_1792608575281_5t96k",
+            "name": "слоты одежды",
+            "sourceItemId": "id_1792608575281_vu3f8",
+            "capacity": 1,
+            "items": []
+          },
+          "value": {
+            "id": "id_1792608575281_5t96k",
+            "name": "слоты одежды",
+            "sourceItemId": "id_1792608575281_vu3f8",
+            "capacity": 1,
+            "items": [
+              {
+                "id": "id_1795371530658_6phnm",
+                "name": "Ключ от комнаты в таверне",
+                "desc": "",
+                "comment": "",
+                "stats": {
+                  "hp": 0,
+                  "str": 0,
+                  "agi": 0,
+                  "int": 0
+                },
+                "quantity": 1,
+                "log": [],
+                "revealed": true
+              }
+            ]
           }
         }
       ]
