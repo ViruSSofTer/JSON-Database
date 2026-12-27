@@ -128,29 +128,6 @@
       "log": [],
       "quantity": 1,
       "slot": "палец"
-    },
-    {
-      "id": "id_1798383029561_1u4pn",
-      "name": "Рабочие перчатки",
-      "desc": "Кухонные перчатки для работы с продуктами. Концы пальцев порваны когтями.",
-      "comment": "",
-      "stats": {
-        "hp": 0,
-        "str": 0,
-        "agi": 0,
-        "int": 0
-      },
-      "quantity": 1,
-      "description": "Кухонные перчатки для работы с продуктами. Концы пальцев порваны когтями.",
-      "revealed": true,
-      "category": "equipment",
-      "log": [],
-      "extraSlots": 0,
-      "extraSlotsName": "",
-      "hiddenDescription": "",
-      "condition": "",
-      "slot": "перчатки",
-      "obtained": ""
     }
   ],
   "inventory": [
@@ -249,6 +226,29 @@
       "slot": "",
       "obtained": "",
       "revealed": true
+    },
+    {
+      "id": "id_1798383029561_1u4pn",
+      "name": "Рабочие перчатки",
+      "desc": "Кухонные перчатки для работы с продуктами. Концы пальцев порваны когтями.",
+      "comment": "",
+      "stats": {
+        "hp": 0,
+        "str": 0,
+        "agi": 0,
+        "int": 0
+      },
+      "quantity": 1,
+      "description": "Кухонные перчатки для работы с продуктами. Концы пальцев порваны когтями.",
+      "revealed": true,
+      "category": "equipment",
+      "log": [],
+      "extraSlots": 0,
+      "extraSlotsName": "",
+      "hiddenDescription": "",
+      "condition": "",
+      "slot": "перчатки",
+      "obtained": ""
     }
   ],
   "extraSections": [
@@ -10672,6 +10672,69 @@
                 "comment": ""
               }
             ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "id_1798387073533_mtbyi",
+      "time": "27.12.2026, 18:57",
+      "text": "Сез.1.5 Сесс.38 | Чушка | Перемещено «Рабочие перчатки»: Экипировка → Инвентарь",
+      "type": "delta",
+      "delta": [
+        {
+          "op": "remove",
+          "path": "equipment",
+          "id": "id_1798383029561_1u4pn",
+          "oldValue": {
+            "id": "id_1798383029561_1u4pn",
+            "name": "Рабочие перчатки",
+            "desc": "Кухонные перчатки для работы с продуктами. Концы пальцев порваны когтями.",
+            "comment": "",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "quantity": 1,
+            "description": "Кухонные перчатки для работы с продуктами. Концы пальцев порваны когтями.",
+            "revealed": true,
+            "category": "equipment",
+            "log": [],
+            "extraSlots": 0,
+            "extraSlotsName": "",
+            "hiddenDescription": "",
+            "condition": "",
+            "slot": "перчатки",
+            "obtained": ""
+          }
+        },
+        {
+          "op": "add",
+          "path": "inventory",
+          "value": {
+            "id": "id_1798383029561_1u4pn",
+            "name": "Рабочие перчатки",
+            "desc": "Кухонные перчатки для работы с продуктами. Концы пальцев порваны когтями.",
+            "comment": "",
+            "stats": {
+              "hp": 0,
+              "str": 0,
+              "agi": 0,
+              "int": 0
+            },
+            "quantity": 1,
+            "description": "Кухонные перчатки для работы с продуктами. Концы пальцев порваны когтями.",
+            "revealed": true,
+            "category": "equipment",
+            "log": [],
+            "extraSlots": 0,
+            "extraSlotsName": "",
+            "hiddenDescription": "",
+            "condition": "",
+            "slot": "перчатки",
+            "obtained": ""
           }
         }
       ]
